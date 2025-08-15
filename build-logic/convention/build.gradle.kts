@@ -1,16 +1,16 @@
 plugins {
     `kotlin-dsl`
-    kotlin("jvm") version "2.2.10"
+    kotlin("jvm") version "2.2.0"
 }
 
 dependencies {
     implementation(libs.kotlin.plugin)
     implementation(libs.kotlin.compose.plugin)
 
-    
+
                 implementation(libs.android.gradle.plugin)
                 implementation(libs.hilt.plugin)
-            
+
 }
 
 
